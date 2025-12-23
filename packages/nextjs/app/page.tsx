@@ -25,14 +25,12 @@ const Home: NextPage = () => {
     try {
       await requestTokens({
         functionName: "withdraw",
-        args: [amount], 
+        args: [amount],
       });
     } catch (e) {
       console.error("Faucet 요청 중 에러 발생:", e);
     }
   };
-
-  const formatAddress = (addr: string) => `${addr.slice(0, 6)}...${addr.slice(-4)}`;
 
   return (
     <div className="flex items-center flex-col flex-grow pt-10">
@@ -40,8 +38,6 @@ const Home: NextPage = () => {
         <h1 className="text-center mb-8">
           <span className="block text-4xl font-bold text-primary">MOON DApp 🌙</span>
         </h1>
-
-
         <div className="flex justify-center items-center space-x-3 bg-base-300 p-4 rounded-2xl shadow-inner min-h-[70px]">
           <p className="my-0 font-medium text-base-content/70">연결된 지갑:</p>
           {connectedAddress ? (
@@ -51,7 +47,7 @@ const Home: NextPage = () => {
                 {connectedAddress.slice(0, 6)}...{connectedAddress.slice(-4)}
               </span>
               {/* 클릭 시 주소 복사 버튼 (Scaffold-ETH 기본 스타일 활용) */}
-              <button 
+              <button
                 onClick={() => {
                   navigator.clipboard.writeText(connectedAddress);
                   alert("주소가 복사되었습니다!");
