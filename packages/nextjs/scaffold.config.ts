@@ -33,7 +33,8 @@ const scaffoldConfig = {
   // You can get your own at https://cloud.walletconnect.com
   // It's recommended to store it in an env variable:
   // .env.local for local testing, and in the Vercel/system env config for live apps.
-  walletConnectProjectId: process.env.NEXT_PUBLIC_WALLET_CONNECT_PROJECT_ID || "308f489a69b4ec068d0736ce34bd154f",
+  // 수정 walletConnectProjectId: process.env.NEXT_PUBLIC_WALLET_CONNECT_PROJECT_ID || "308f489a69b4ec068d0736ce34bd154f",
+  walletConnectProjectId: "308f489a69b4ec068d0736ce34bd154f",
   onlyLocalBurnerWallet: false,
 } as const satisfies ScaffoldConfig;
 
